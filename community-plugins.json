@@ -49432,5 +49432,12 @@
     "author": "Xianpi Duan",
     "description": "Provides optional offline resources for ZotFlow reading features. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "duanxianpi/zotflow-enhancement-pack"
+  },
+  {
+    "id": "oss-sync",
+    "name": "Obsidian Sync & Share",
+    "author": "OSS Project",
+    "description": "Self-hosted sync & share for Obsidian: Markdown + attachments + .obsidian config, LWW-based multi-device sync, lightweight blog publishing, and collaboration editing.",
+    "repo": "helantianshen/oss-sync"
   }
 ]
